@@ -1,0 +1,7 @@
+console.log("Game maker")
+console.log("we learn how to create a game")
+console.log("first we learn the basis concept of GAME")
+console.log("we need a software")
+console.log("and we create a animintion bot")
+console.log("thanks and regards")
+console.log("machhindra")

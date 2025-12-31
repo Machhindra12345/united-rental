@@ -1,0 +1,8 @@
+console.log(" Hi how are you")
+console.log("hihihsjdfkjaksdhflasl")
+console.log("hejdkjndhjsndkjfhmt djflaksjdifjdfdf")
+console.log("mai aisa kyu hu")
+console.log(" Hi how are you")
+console.log("hihihsjdfkjaksdhflasl")
+console.log("hejdkjndhjsndkjfhmt djflaksjdifjdfdf")
+console.log("mai aisa kyu hu")
